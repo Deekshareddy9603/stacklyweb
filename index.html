@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Corporate UI</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= GLOBAL WRAPPER ================= -->
+<div class="main-wrapper">
+
+  <!-- Background animation layer -->
+  <div class="global-bg">
+    <div class="gradient-orb orb1"></div>
+    <div class="gradient-orb orb2"></div>
+    <div class="gradient-orb orb3"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo (Clickable Home) -->
+      <a href="index.html" class="logo">
+        <img src="./132d78041_stacklylogo3x.webp" alt="Stackly Logo">
+      </a>
+
+      <!-- Navigation -->
+      <nav class="nav-links">
+        <a href="index.html" class="nav-item active" data-section="hero">Home</a>
+        <a href="./404.html" class="nav-item" data-section="portfolio">Work</a>
+        <a href="./404.html" class="nav-item" data-section="services">Services</a>
+        <a href="./404.html" class="nav-item" data-section="about">About</a>
+        <a href="./404.html" class="nav-item" data-section="footer">Contact</a>
+       <a href="auth.html" class="nav-item"></a>
+<button class="btn primary desktop-only" onclick="location.href='auth.html?mode=signup'">Sign Up</button>
+    <button class="btn primary" onclick="location.href='auth.html? mode=signup'">Sign In</button>
+      </nav>
+<div class="nav-cta">
+    <button class="btn ghost desktop-only" onclick="location.href='auth.html?mode=signin'">Sign In</button>
+    <button class="btn primary desktop-only" onclick="location.href='auth.html?mode=signup'">Sign Up</button>
+    <div class="menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+</div>
+   </div>
+  </header>
+
+
+  <section id="hero" class="hero ref-hero">
+
+    <div class="hero-box">
+
+      <!-- IMAGE -->
+      
+
+      <!-- OVERLAY -->
+      <div class="hero-overlay"></div>
+
+      <!-- CONTENT (IMPORTANT: OUTSIDE overlay) -->
+      <div class="hero-content">
+        <h1>STACKLY TECHNOLOGIES <br><span></span></h1>
+        <p>Stackly is an emerging IT services and consulting company, founded around 2015 and officially incorporated in 2022, specializing in AI-driven.</p>
+        <button class="btn ghost" onclick="location.href='404.html'">
+          Read More
+        </button>
+      </div>
+
+      <div class="hero-image">
+        <img src="./about.webp" alt="Hero">
+      </div>
+
+    </div>
+  
+  </section>
+  <!-- ================= CLIENT STRIP (MARQUEE) ================= -->
+
+ 
+
+    <!-- ================= SERVICES (INTERACTIVE GRID) ================= -->
+    
+  <section id="services" class="services">
+
+    <div class="container">
+
+      <!-- SECTION HEADER -->
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Custom software development, responsive web applications, and full-stack development using technologies like React, Node.js, and Python.</p>
+      </div>
+
+      <!-- SERVICES GRID -->
+      <div class="services-grid">
+
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Software & Web Developmen</h3>
+          <p>
+            Custom software development, responsive web applications, and full-stack development using technologies
+          </p>
+
+        </a>
+
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p> Creation of cross-platform (Flutter/React Native) and native (iOS/Android) mobile applications.</p>
+        </a>
+
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>AI and Automation</h3>
+          <p> Implementation of AI-powered solutions, including chatbots, voice recognition, and robotic process.</p>
+        </a>
+
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Digital Strategy</h3>
+          <p>Data-driven strategies to scale your product and maximize your online presence.</p>
+        </a>
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3>Digital Marketing & Branding</h3>
+          <p> Social media management, targeted ad campaigns (Google/Facebook Ads), and brand identity design..</p>
+        </a>
+
+        <a href="./404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Data and Content Management</h3>
+          <p> Organizing and maintaining data to improve accessibility and accuracy, including analytics reporting.</p>
+        </a>
+
+        <a href="404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-search"></i>
+          </div>
+          <h3>Market Entry Strategy</h3>
+          <p>Improve search rankings and increase online visibility with smart SEO strategies.</p>
+        </a>
+
+        <a href="404.html" class="service-card glass">
+          <div class="icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <h3>Cloud & IT Consulting</h3>
+          <p> Cloud computing solutions (AWS, Google Cloud, Azure), IT infrastructure optimization, and cybersecurity network building..</p>
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+    <!-- ================= SPLIT ABOUT (PARALLAX) ================= -->
+
+  <section id="about" class="about-split">
+
+    <!-- LEFT PARALLAX -->
+
+    <div class="about-left">
+
+      <div class="image-frame glass">
+        <img src="./cyber6.webp" alt="About Image">
+      </div>
+
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="about-right">
+
+      <h2>What we do</h2>
+
+      <p class="about-lead">
+        AI Implementation: Integration of machine learning and Natural Language Processing (NLP) into workflows.Workflow Automation: Using AI micro-agents to handle repetitive tasks like reporting or customer story drafting.Digital Marketing & Branding:Comprehensive Marketing: Services include SEO, social media marketing (Instagram, Facebook, LinkedIn), and targeted ad campaigns.
+      </p>
+
+      
+    </div>
+
+  </section>
+
+  <!-- ================= STATS (COUNTER + FLOAT) ================= -->
+
+
+  
+
+        
+    
+
+
+  <!-- ================= SHOWCASE (HOVER REVEAL) ================= -->
+  <section id="portfolio" class="showcase">
+
+    <div class="container"> <!-- ✅ ADD THIS -->
+
+      <!-- HEADER -->
+      <div class="showcase-header">
+        <span class="section-tag">Portfolio</span>
+        <h2>Projects</h2>
+        <p>
+           Focuses on helping software firms enter and scale in SEA/GCC markets, providing market-entry strategy, regional execution, and enterprise implementation.
+        </p>
+      </div>
+
+      <!-- PROJECT GRID -->
+      <div class="showcase-grid">
+
+        <a href="404.html" class="project">
+          <img src="./blog1.webp" alt="project1">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">Web App</span>
+            <h3> Business OS Dashboard</h3>
+            <p>Specifically for Instagram and WhatsApp sellers, this dashboard acts as a high-speed terminal for generating professionally.</p>
+          </div>
+        </a>
+
+        <a href="404.html" class="project">
+          <img src="./blog2_optimized_90.webp" alt="project2">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">UI/UX</span>
+            <h3>Data & Stakeholder Reporting</h3>
+            <p>Stackly creates concise, automated dashboards for businesses to track performance metrics and provide real-time impact.</p>
+          </div>
+        </a>
+
+         <a href="404.html" class="project">
+          <img src="./blog3.webp" alt="project3">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">Mobile App</span>
+            <h3>Centralized Tool Management</h3>
+            <p>A "Smart Stack Manager" allows users to organize their favorite tools, links, and resources into customizable.</p>
+          </div>
+        </a>
+
+        <a href="404.html" class="project">
+          <img src="./blog4_optimized_90.webp" alt="project3">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">Mobile App</span>
+            <h3>Real-Time Analytics</h3>
+            <p> Many of their tools, such as the URL shortener and digital vCards, feature built-in dashboards for real-time.</p>
+          </div>
+        </a>
+
+        <a href="404.html" class="project">
+          <img src="./cloud_5_optimized_90.webp" alt="project3">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">Mobile App</span>
+            <h3>AI & Automation</h3>
+            <p>Implementing machine learning and NLP for chatbots and smart content generation..</p>
+          </div>
+        </a>
+
+        <a href="404.html" class="project">
+          <img src="./cyber6.webp" alt="project4">
+          <div class="overlay"></div>
+
+          <div class="project-content">
+            <span class="project-tag">E-Commerce</span>
+            <h3>Educational Projects</h3>
+            <p>Stackly also provides resources for students, such as a collection of "Final Year Full-Stack Projects.</p>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIAL (GLASS SLIDER) ================= -->
+  <section class="testimonials">
+
+    <div class="container">
+
+      <!-- HEADER -->
+      <div class="testimonial-header">
+        <span class="section-tag"></span>
+        <h2>What Our Clients Say</h2>
+        
+      </div>
+
+      <!-- SLIDER -->
+      <div class="testimonial-wrapper">
+
+        <div class="testimonial-track">
+
+          <!-- CARD 1 -->
+          <div class="testimonial-card glass">
+            <p>“Stackly delivered beyond expectations. The UI is stunning and performance is top-notch.”</p>
+            <div class="user">
+              <strong>Srikanth</strong>
+              <span>MNC Founder</span>
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="testimonial-card glass">
+            <p>“Highly professional team with great attention to detail. Loved working with them.”</p>
+            <div class="user">
+              <strong>Karthick</strong>
+              <span>CEO</span>
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="testimonial-card glass">
+            <p>“Their design and development quality is truly next level. Highly recommended.”</p>
+            <div class="user">
+              <strong>Abishek sin</strong>
+              <span>Manager</span>
+            </div>
+          </div>
+
+          <!-- DUPLICATE (for infinite loop) -->
+          <div class="testimonial-card glass">
+            <p>“Stackly delivered beyond expectations. The UI is stunning and performance is top-notch.”</p>
+            <div class="user">
+              <strong>Chethan</strong>
+              <span>Co-founder</span>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass">
+            <p>“Highly professional team with great attention to detail. Loved working with them.”</p>
+            <div class="user">
+              <strong>Loith Kan</strong>
+              <span>Leader</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="footer"class="footer">
+
+  <div class="container footer-grid">
+
+    <!-- BRAND -->
+    <div class="footer-col">
+      <a href="index.html" class="logo">
+        
+      </a>
+      <p class="footer-desc">
+        Building high-performance digital experiences with modern design,
+        scalability, and innovation at the core.
+      </p>
+
+      <div class="footer-socials">
+        <a href="404.html"><i class="fab fa-linkedin-in"></i></a>
+        <a href="404.html"><i class="fab fa-twitter"></i></a>
+        <a href="404.html"><i class="fab fa-github"></i></a>
+        <a href="404.html"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <a href="404.html">Home</a>
+      <a href="404.html">Services</a>
+      <a href="404.html">Work</a>
+      <a href="404.html">About</a>
+      <a href="404.html">Contact</a>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <a href="404.html">Web Development</a>
+      <a href="404.html">Mobile development</a>
+      <a href="404.html">AI and Automation</a>
+      <a href="404.html">Digital Strategy</a>
+      <a href="404.html">Market Entry</a>
+      <a href="404.html">Could And IT consulting</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Begur, Bengaluru, India</p>
+      <p><i class="fas fa-phone-alt"></i> +91 8152998724</p>
+      <p><i class="fas fa-envelope"></i> contact@stackly.dev</p>
+
+      <div class="newsletter">
+        <input type="email" placeholder="Your email">
+        <button class="btn primary" onclick="location.href='404.html'">
+          Subscribe
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- SUB FOOTER -->
+  <div class="footer-bottom">
+    <p>© 2026 Stackly. All rights reserved.</p>
+  </div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+

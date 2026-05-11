@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly | Authentication</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Specific styling for this page to center the form */
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0a0a0a; /* Matches your main theme */
+        }
+        .auth-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            color: white;
+        }
+        .auth-card input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-card">
+        <h2>Welcome to Stackly</h2>
+        <p>Enter your details to continue</p>
+        <form>
+            <input type="email" placeholder="Email Address" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit" class="btn primary" style="width: 100%; margin-top: 20px;">Get Started</button>
+        </form>
+        <p style="margin-top: 20px; font-size: 0.9rem;">
+            <a href="index.html" style="color: #00adef; text-decoration: none;">← Back to Home</a>
+        </p>
+    </div>
+
+    <script>
+    // 1. Get the mode from the URL
+    const params = new URLSearchParams(window.location.search);
+    const mode = params.get('mode');
+
+    // 2. Find the text elements
+    const title = document.querySelector('h2');
+    const desc = document.querySelector('p');
+    const button = document.querySelector('.btn.primary');
+
+    // 3. Change details based on the mode
+    if (mode === 'signup') {
+        title.innerText = "Create Your Account";
+        desc.innerText = "Join Stackly today to explore our services.";
+        button.innerText = "Sign Up";
+    } else {
+        // Default is Sign In
+        title.innerText = "Welcome Back";
+        desc.innerText = "Please enter your details to login.";
+        button.innerText = "Sign In";
+    }
+</script>
+</body>
+</html>
